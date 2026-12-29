@@ -1,0 +1,105 @@
+/* ==========================================================================
+   STYLES: THEME
+   Every colour, size and corner of the site. Change the look here, not in the pages.
+
+   HOW COLOUR IS USED  (write your own rules here, and keep them true)
+   - Accent: you can act on this, or this is selected.
+   - Good, warn, bad: a state. Always with a word beside it.
+   - Zones: a place. Used for a section's background and heading.
+
+   The values below are placeholders. Replace them with the brand's own colours, then
+   measure: text at least 4.5:1, edges of controls at least 3:1.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces, from back to front */
+  --page: #f3f4f1;
+  --card: #fdfdfb;
+  --popup: #ffffff;
+  --line: #dfe2db;
+  --control: #7d857a; /* edges of inputs: at least 3:1 */
+
+  /* Text */
+  --ink: #20261f;
+  --ink-quiet: #535c51;
+  --on-fill: #ffffff; /* text on a filled colour. Never reuse --card for this */
+
+  /* Accent: a deeper version of the logo colour, dark enough for text */
+  --accent: #2f5d3a;
+  --accent-hover: #234a2d;
+  --accent-soft: #dfeadf;
+
+  /* State */
+  --good: #1d6a3c;
+  --good-soft: #dcf1e2;
+  --warn: #7a5200;
+  --warn-soft: #fbeec6;
+  --bad: #a8321f;
+  --bad-soft: #fbe3dd;
+
+  /* Zones: one for each part of the site */
+  --zone-1: #e9efe4;
+  --zone-2: #f2ebdd;
+  --zone-3: #e4ecef;
+
+  /* Type: these sizes only */
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-title: var(--font); /* a brand site can use its own title font here */
+  --text-note: 12px;
+  --text-body: 14px;
+  --text-panel: 17px;
+  --text-group: 24px;
+  --text-page: 30px;
+  --text-figure: 34px;
+
+  /* Space and corners */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 40px;
+  --corner-control: 8px;
+  --corner-card: 12px;
+  --shadow-popup: 0 12px 40px rgb(20 28 20 / 0.2);
+
+  /* Icons: these sizes only */
+  --icon-button: 16px;
+  --icon-alone: 20px;
+  --icon-menu: 24px;
+}
+
+/* The dark theme changes the same names, so pages need no dark rules of their own. */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --page: #141814;
+  --card: #1e241e;
+  --popup: #283028;
+  --line: #333d33;
+  --control: #7f8c7e;
+  --ink: #eef2ec;
+  --ink-quiet: #b5bfb3;
+  --on-fill: #10160f;
+  --accent: #9fd0a9;
+  --accent-hover: #b7dfbf;
+  --accent-soft: #29392b;
+  --good: #93d8aa;
+  --good-soft: #1f3a29;
+  --warn: #efc970;
+  --warn-soft: #3d3216;
+  --bad: #f5ab9c;
+  --bad-soft: #452620;
+  --zone-1: #1a211a;
+  --zone-2: #23201a;
+  --zone-3: #1a2124;
+  --shadow-popup: 0 12px 40px rgb(0 0 0 / 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
